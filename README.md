@@ -1,8 +1,7 @@
 # Image Classification of Happy and Sad Faces Using CNN on CPU and GPU
 
 ### PDC Lab Project  
-**Muhammad Usman Shahid – F2022376068**  
-**Abdullah – F2022376044**
+**Muhammad Usman Shahid – F2022376068**
 
 ---
 
