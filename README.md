@@ -1,9 +1,16 @@
 # Image Classification of Happy and Sad Faces Using CNN on CPU and GPU
 
 ### PDC Lab Project  
-**Muhammad Usman Shahid – F2022376068**
+**Muhammad Usman Shahid**
 
 ---
+
+## Reproducibility
+
+- Notebook: [main.ipynb](main.ipynb)
+- Dependencies: [requirements.txt](requirements.txt)
+- The benchmark values below are original coursework results, not independently reproduced. Hardware, library versions, sample size and warm-up affect timing.
+- Expression labels describe the dataset categories, not a person's actual feelings or mental state.
 
 ## 📌 Objective
 
