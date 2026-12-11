@@ -116,8 +116,8 @@ Speed-up = CPU time / GPU time
 
 ## ✅ Conclusion
 
-The GPU implementation significantly outperforms the CPU in both **training** and **inference time**, particularly as the dataset grows. Speed-up ratios range from modest (1.2x) to substantial (4.4x). Importantly, **classification accuracy remains stable** between the two environments, proving that GPU acceleration offers performance benefits **without compromising quality**.
+In the reported training benchmarks, GPU execution is faster than CPU execution, with training speed-ups of 1.27x to 4.40x. However, the separate inference results show rounded speed-ups of 0.33x to 1.00x: for these small samples, GPU inference is slower or approximately equal to CPU inference. Transfer and initialization overhead are possible contributors, but were not isolated by this experiment.
 
-TensorFlow's built-in support for GPU via CUDA proves sufficient—**no additional parallel programming** (like PyCUDA) is needed to leverage GPU capabilities.
+Reported classification accuracy is not identical across all runs, so the results do not establish equivalent model quality. For a stronger comparison, use the same dataset split, random seeds and model settings, record hardware and library versions, and repeat timed runs after warm-up. TensorFlow's GPU support allows the workload to run without writing custom CUDA kernels.
 
 ---
